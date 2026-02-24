@@ -1,0 +1,57 @@
+﻿
+@* <cute image-link="D:\DU\SEM-4TH\.N. *@
+
+@* ....E0T\Customtaghelper\wwwroot\Images\Diwali.jpg" alternative-text="diwali"></cute> *@
+
+
+@{
+	ViewData["Title"] = "Home Page";
+}
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/
+jquery.min.js"></script>
+<h1>
+	Welcome to the jQuery Form Events <br />(focus, blur, change,
+	select, submit)!
+</h1>
+<hr />
+<form id="sForm">
+	<div>
+		<label>Name:</label>
+		<input type="text" id="sname" />
+	</div>
+	<div>
+		<label>Class:</label>
+		<input type="text" id="sclass" />
+	</div>
+	<div>
+		<label>Country:</label>
+		<select id="scountry">
+			<option value="USA">USA</option>
+			<option value="Canada">Canada</option>
+			<option value="UK">UK</option>
+		</select>
+	</div>
+	<input type="submit">
+</form>
+<hr />
+<div id="test" style="border:dotted"></div>
+<script>
+	$(document).ready(function () {
+	$('#sname,#sclass,#scountry').focus(function(){
+	$(this).css('background-color', '#e0f7fa');
+	});
+	$('#sname,#sclass,#scountry').blur(function(){
+	$(this).css('background-color', '');
+	});
+	$('#scountry').change(function(){
+	let a = $(this).val();
+	$('#test').html(a);
+	});
+	$('#sname,#sclass').select(function(){
+	$(this).css('background-color','yellow');
+	});
+	$('#sForm').submit(function(){
+	alert("Your form is submitted successfully");
+	});
+	});
+</script>

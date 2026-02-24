@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Form</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <form method="post" asp-controller="Product" asp-action="Save">
+            <div class="form-group">
+                <label for="productId">Product ID</label>
+                <input type="text" class="form-control" id="productId" name="productId" placeholder="Enter Product ID">
+            </div>
+            <div class="form-group">
+                <label for="productName">Product Name</label>
+                <input type="text" class="form-control" id="productName" name="productName" placeholder="Enter Product Name">
+            </div>
+            <div class="form-group">
+                <label for="price">Price</label>
+                <input type="text" class="form-control" id="price" name="price" placeholder="Enter Price">
+            </div>
+            <div class="form-group"> 
+                <label>Category</label><br> 
+                 <div class="form-check form-check-inline"> 
+                    <input class="form-check-input" type="checkbox" id="category1" value="option1"> 
+                    <label class="form-check-label" for="category1">Grocery</label> 
+                 </div> 
+                <div class="form-check form-check-inline"> 
+                     <input class="form-check-input" type="checkbox" id="category2" value="option2"> 
+                    <label class="form-check-label" for="category2">Beauty</label> 
+                 </div> 
+
+            @*     <div class="form-check form-check-inline"> *@
+            @*         <input class="form-check-input" type="checkbox" id="category3" value="option3"> *@
+            @*         <label class="form-check-label" for="category3">Electronics</label> *@
+            @*     </div> 
+                <!-- Add more categories as needed -->
+            <@* /div>
+            <div class="form-group">
+                <label for="rating">Rating (1-5)</label>
+                <input type="number" class="form-control" id="rating" name="rating" min="1" max="5">
+            </div>
+            <div class="form-group">
+                <label for="productDescription">Product Description</label>
+                <textarea class="form-control" id="productDescription" name="productDescription" rows="3"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="productCompany">Product Company</label>
+                <select class="form-control" id="productCompany" name="productCompany">
+                    <option value="company1">Amul</option>
+                    <option value="company2">Dell</option>
+                    <option value="company2">vivo</option>
+                    <!-- Add more options as needed -->
+                </select>
+            </div> *@
+            
+            <input type="submit" class="btn btn-primary" value="Submit">
+        </form>
+    </div>
+
+    @*     <!-- Bootstrap JS and dependencies --> *@
+    @*     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script> *@
+    @*     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script> *@
+    @*     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> *@
+</body>
+</html>

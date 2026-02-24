@@ -1,0 +1,52 @@
+﻿@model DataTable
+@using System.Data
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-12">
+
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Employee List</h5>
+
+                    <div class="d-flex justify-content-end">
+
+                    </div>
+                    <span class="text-danger">@TempData["ErrorMessage"]</span>
+
+                    <table class="table datatable">
+                        <thead>
+                            <tr>
+
+
+                                <th>Name</th>
+                                <th>Salary</th>
+                                <th>Department</th>
+                                <th>Joining Date</th>
+                               
+
+
+                            </tr>
+                        </thead>
+                        <tbody>
+
+
+                            @foreach (DataRow datarow in Model.Rows)
+                            {
+                                <tr>
+                                    <td>@datarow["EmpName"]</td>
+                                    <td>@datarow["EmpSalary"]</td>
+                                    <td>@datarow["EmpDepartment"]</td>
+                                    <td>@datarow["EmpJoiningDate"]</td>
+                                  
+
+
+
+                                </tr>
+                            }
+
+
+                        </tbody>
+                    </table>
+                </div></div></div></div>
+</section>

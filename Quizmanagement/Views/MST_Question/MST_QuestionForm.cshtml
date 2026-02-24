@@ -1,0 +1,169 @@
+﻿@model Quizmanagement.Models.QuestionModel 
+
+ <div class="pagetitle"> 
+      <h1>Form Layouts</h1>
+    <nav>
+        <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Home</a></li> 
+              <li class="breadcrumb-item">Forms</li> 
+              <li class="breadcrumb-item active">QuestionForm</li> 
+          </ol>
+      </nav> 
+ </div><!-- End Page Title --> 
+
+ <section class="section"> 
+     <div class="row"> 
+         <div class="col-lg-12"> 
+
+             <div class="card"> 
+                 <div class="card-body"> 
+                     <h5 class="card-title">Add Question</h5> 
+
+                     <!-- Horizontal Form --> 
+
+                     <div class="container mt-5"> 
+                         <form asp-action="QuestionAddEdit" asp-controller="MST_Question" method="post">
+
+                        
+
+                             <style> 
+                                 .required-star { 
+                                     color: red; 
+                                     margin-right: 5px;  
+                                 } 
+
+                                 .form-label { 
+                                     width: 200px;  
+                                     margin-right: 10px;  
+                                 } 
+
+                                 .form-control { 
+                                     flex: 1;  
+                                 } 
+
+                                 .text-start { 
+                                     margin-top: 10px; 
+                                 } 
+                             </style> 
+                             <input type="hidden" asp-for="QuestionID" />  
+                             @* <input type="hidden" asp-for="QuestionID" />  *@
+
+      
+                            <!-- Question Text --> 
+                             <div class="mb-3 row"> 
+                                 <label for="questionText" class="col-sm-2 col-form-label text-start"> 
+                                     <span class="required-star">*</span>Question Text </label>
+                                 
+                                 <div class="col"> 
+                                     <textarea asp-for="QuestionText" class="form-control"  rows="4" placeholder="Enter question"></textarea> 
+                                 </div> 
+                             </div>
+                        
+                            <!--question level-->
+                         
+
+                            <div class="mb-3 row">
+                                <label for="questionlevel" class="col-sm-2 col-form-label text-start" >
+                                    <span class="required-star">*</span>Question Level
+                                </label>
+                                <div class="col">
+                                    <select class="form-control" asp-for="QuestionLevelID"> 
+                                         <option value="">Select question level</option> 
+                                         @foreach (var questionlevel in ViewBag.QuestionLevelList) 
+                                         { 
+                                             <option value="@questionlevel.QuestionLevelID">@questionlevel.QuestionLevel</option> 
+                                         } 
+                                     </select> 
+                                    </div>
+                             </div>
+
+
+                             <!-- Option A --> 
+                             <div class="mb-3 row"> 
+                                 <label for="optionA" class="col-sm-2 col-form-label text-start"> 
+                                     <span class="required-star">*</span>Option A 
+                                 </label> 
+                                 <div class="col"> 
+                                     <input asp-for="OptionA" type="text" class="form-control"  placeholder="Enter Option A" > 
+                                     <span asp-validation-for="OptionA" class="text-danger"></span> 
+                                 </div> 
+                             </div> 
+
+                             <!-- Option B --> 
+                             <div class="mb-3 row"> 
+                                 <label for="optionB" class="col-sm-2 col-form-label text-start"> 
+                                         <span class="required-star">*</span>Option B 
+                                </label> 
+                                 <div class="col"> 
+                                     <input asp-for="OptionB" type="text" class="form-control"  placeholder="Enter Option B" > 
+                                     <span asp-validation-for="OptionB" class="text-danger"></span> 
+                                 </div> 
+                             </div> 
+
+                             <!-- Option C --> 
+                             <div class="mb-3 row"> 
+                                 <label for="optionC" class="col-sm-2 col-form-label text-start"> 
+                                         <span class="required-star">*</span>Option C 
+                                 </label>
+                                <div class="col">
+                                     <input asp-for="OptionC" type="text" class="form-control"  placeholder="Enter Option C" > 
+                                     <span asp-validation-for="OptionC" class="text-danger"></span> 
+                                 </div> 
+                             </div> 
+
+                             <!-- Option D --> 
+                             <div class="mb-3 row"> 
+                                 <label for="optionD" class="col-sm-2 col-form-label text-start"> 
+                                     <span class="required-star">*</span>Option D 
+                                 </label> 
+                                 <div class="col"> 
+                                     <input asp-for="OptionD" type="text" class="form-control"  placeholder="Enter Option D" > 
+                                     <span asp-validation-for="OptionD" class="text-danger"></span> 
+                                 </div> 
+                             </div> 
+
+                             <!-- Correct Option -->
+
+                             <div class="mb-3 row"> 
+                                 <label for="CorrectOption" class="col-sm-2 col-form-label text-start"> 
+                                     <span class="required-star">*</span>Correct Option 
+                                 </label> 
+
+                                 <div class="col"> 
+                              
+
+                                 <input asp-for="CorrectOption" type="text" class="form-control"> 
+                                 <span asp-validation-for="CorrectOption" class="text-danger"></span> 
+                             </div> 
+                             </div> 
+                           
+                             <!-- Question Marks --> 
+                             <div class="mb-3 row"> 
+                                 <label for="questionMarks" class="col-sm-2 col-form-label text-start"> 
+                                     <span class="required-star">*</span>Marks 
+                                 </label> 
+                                 <div class="col"> 
+                                     <input asp-for="QuestionMarks" type="number" class="form-control" /> 
+                                     <span asp-validation-for="QuestionMarks" class="text-danger"></span> 
+                                 </div> 
+                             </div> 
+
+                             <!-- Submit Button --> 
+                             <div class="mb-3 row"> 
+                              
+                                <div class="col-sm-6 offset-sm-2">
+                                    <button type="submit" class="btn btn-success me-2">Save</button>
+                                    <a class="btn btn-danger" asp-controller="MST_Question" asp-action="MST_QuestionList">Cancel</a>
+                                </div>
+
+                             </div> 
+                     </form> 
+
+                  </div> 
+
+                 </div> 
+             </div> 
+         </div> 
+     </div> 
+ </section> 
+

@@ -1,0 +1,14 @@
+D:\DU\SEM-4TH\.NET\Test3\bin\Debug\net8.0\Test3.exe
+D:\DU\SEM-4TH\.NET\Test3\bin\Debug\net8.0\Test3.deps.json
+D:\DU\SEM-4TH\.NET\Test3\bin\Debug\net8.0\Test3.runtimeconfig.json
+D:\DU\SEM-4TH\.NET\Test3\bin\Debug\net8.0\Test3.dll
+D:\DU\SEM-4TH\.NET\Test3\bin\Debug\net8.0\Test3.pdb
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\Test3.GeneratedMSBuildEditorConfig.editorconfig
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\Test3.AssemblyInfoInputs.cache
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\Test3.AssemblyInfo.cs
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\Test3.csproj.CoreCompileInputs.cache
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\Test3.dll
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\refint\Test3.dll
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\Test3.pdb
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\Test3.genruntimeconfig.cache
+D:\DU\SEM-4TH\.NET\Test3\obj\Debug\net8.0\ref\Test3.dll

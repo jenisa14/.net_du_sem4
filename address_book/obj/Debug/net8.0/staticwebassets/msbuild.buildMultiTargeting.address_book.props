@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\address_book.props" />
+</Project>

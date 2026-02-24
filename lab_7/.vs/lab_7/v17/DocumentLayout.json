@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|d:\\du\\sem-4th\\.net\\lab_7\\views\\product\\product_form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|solutionrelative:views\\product\\product_form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|d:\\du\\sem-4th\\.net\\lab_7\\views\\product\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|solutionrelative:views\\product\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|d:\\du\\sem-4th\\.net\\lab_7\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|d:\\du\\sem-4th\\.net\\lab_7\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|d:\\du\\sem-4th\\.net\\lab_7\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|d:\\du\\sem-4th\\.net\\lab_7\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|d:\\du\\sem-4th\\.net\\lab_7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|d:\\du\\sem-4th\\.net\\lab_7\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B797093-A459-4C16-8F4A-5D969ECC48E6}|lab_7.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-12T14:05:40.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T03:56:27.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-04T03:41:04.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product_form.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\Product\\Product_form.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Product_form.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\Product\\Product_form.cshtml",
+              "RelativeToolTip": "Views\\Product\\Product_form.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-04T03:26:09.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T03:24:37.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Productlist.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\Product\\Productlist.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Productlist.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\Product\\Productlist.cshtml",
+              "RelativeToolTip": "Views\\Product\\Productlist.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAC0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-04T02:56:15.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T02:55:47.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\lab_7\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-12T14:17:01.325Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

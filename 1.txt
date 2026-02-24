@@ -1,0 +1,15 @@
+--Exec [dbo].[PR_MST_User_SelectByUserNamePassword] 'jenisa' 'jenisa' --check procedure is working or not 
+create procedure MST_User_SelectByUserNamePassword 
+	@UserName varchar(50),
+	@Password varchar(50)
+	--edit top to 200 rows to add data 
+
+AS
+Begin
+Select
+
+	[dbo].[MST_Users]=[UserName],
+	[dbo].[MST_Users].[Password],
+
+From [dbo].[MST_User]
+Where (UserName =@UserName OR Email=@UserName OR Mobail =@UserName)

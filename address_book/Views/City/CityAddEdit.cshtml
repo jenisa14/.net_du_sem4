@@ -1,0 +1,245 @@
+﻿
+@* @model address_book.Models.CityModel *@
+@* <div class="pagetitle"> *@
+@*     <h1>Form Layouts</h1> *@
+@*     <nav> *@
+@*         <ol class="breadcrumb"> *@
+@*             <li class="breadcrumb-item"><a href="index.html">Home</a></li> *@
+@*             <li class="breadcrumb-item">Forms</li> *@
+@*             <li class="breadcrumb-item active">City</li> *@
+@*         </ol> *@
+@*     </nav> *@
+@* </div> *@
+
+@* <section class="section"> *@
+@*     <div class="row"> *@
+@*         <div class="col-lg-12"> *@
+@*             <div class="card"> *@
+@*                 <div class="card-body"> *@
+@*                      <h5 class="card-title">@(Model.QuizID == 0 ? "Add Quiz" : "Edit Quiz")</h5> *@ 
+
+@*                     @* @if (TempData["ErrorMessage"] != null) *@ 
+@*                     @* {  
+@*                     @*     <div class="alert alert-danger">@TempData["ErrorMessage"]</div> *@ 
+@*                     @* }  
+@*                     @* @if (TempData["SuccessMessage"] != null) *@ 
+@*                     @* { *@ 
+@*                     @*     <div class="alert alert-success">@TempData["SuccessMessage"]</div> *@ 
+@*                     @* } *@ 
+
+@*                     <form asp-controller="City" asp-action="CityAddEdit" method="post"> *@
+@*                         <style> *@
+@*                             .required-star { *@
+@*                                 color: red; *@
+@*                                 font-size: 1.2em; *@
+@*                                 margin-right: 5px; *@
+@*                             } *@
+
+@*                             .form-label { *@
+@*                                 width: 150px; *@
+@*                                 margin-right: 10px; *@
+@*                             } *@
+
+@*                             .form-control { *@
+@*                                 flex: 1; *@
+@*                             } *@
+
+@*                             .text-start { *@
+@*                                 margin-top: 10px; *@
+@*                             } *@
+@*                         </style> *@
+@*                         <input type="hidden" asp-for="CityID" /> *@
+@*                         @* <input type="hidden" asp-for="UserID" value="@CommonVariables.UserID()" /> *@ 
+
+@*                         <!-- CIty Name --> *@
+@*                         <div class="mb-3 row"> *@
+@*                             <label for="quizName" class="col-sm-2 col-form-label text-start"> *@
+@*                                 <span class="required-star">*</span> City name *@
+@*                             </label> *@
+@*                             <div class="col"> *@
+@*                                 <input asp-for="CityName" type="text" class="form-control" id="CityName" placeholder="Enter City Name" maxlength="100"> *@
+@*                                 <span asp-validation-for="CityName" class="text-danger"></span> *@
+@*                             </div> *@
+@*                         </div> *@
+
+                     
+
+@*                         <!-- Buttons --> *@
+@*                         <div class="mb-3 row"> *@
+@*                             <div class="col-sm-6 offset-sm-2"> *@
+@*                                 <button type="submit" class="btn btn-success me-2">Save</button> *@
+@*                                 <a class="btn btn-danger" asp-controller="City" asp-action="CityList">Cancel</a> *@
+@*                             </div> *@
+@*                         </div> *@
+
+                       
+@*                     </form> *@
+@*                 </div> *@
+@*             </div> *@
+@*         </div> *@
+@*     </div> *@
+@* </section> *@
+
+@* @section Scripts { *@
+@*     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> *@
+@*     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script> *@
+@*     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.11/jquery.validate.unobtrusive.min.js"></script> *@
+@* } *@
+
+
+@{
+    ViewData["Title"] = "City Add/Edit"; Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@model address_book.Models.CityModel
+
+
+<main id="main" class="main">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="page-header">
+                    <h1>City Add/Edit</h1>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12">
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">City Add/Edit</h3>
+                    </div>
+                    <div class="panel-body">
+                        <h4 class="text-success">@TempData["CityInsertMessage"]</h4>
+                        <form class="form-horizontal"
+                              role="form"
+                              method="post"
+                              asp-controller="City"
+                              asp-action="Save">
+                            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                            @Html.HiddenFor(x => x.CityID)
+
+                            <div class="form-group">
+                                <label for="CountryID" class="col-md-3 control-label"><span class="text-danger">*</span>Country Name</label>
+                                <div class="col-md-9">
+                                    <select id="CountryID"
+                                            name="CountryID"
+                                            class="form-control"
+                                            asp-for="CountryID">
+                                        <option value="">Select Country</option>
+                                        @foreach (var country in ViewBag.CountryList)
+                                        {
+                                            <option value="@country.CountryID">
+                                                @country.CountryName
+                                            </option>
+                                        }
+                                    </select>
+                                    <span asp-validation-for="CountryID" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="StateID" class="col-md-3 control-label"><span class="text-danger">*</span>State Name</label>
+                                <div class="col-md-9">
+                                    <select id="StateID"
+                                            name="StateID"
+                                            class="form-control"
+                                            asp-for="StateID">
+                                        <option value="">Select State</option>
+                                        @if (ViewBag.StateList != null)
+                                        {
+                                            foreach (var state in
+                                            ViewBag.StateList)
+                                            {
+                                                if (state.StateID == Model.StateID)
+                                                {
+                                                    <option value="@state.StateID">@state.StateName</option>
+                                                }
+                                                else
+                                                {
+                                                    <option value="@state.StateID">@state.StateName</option>
+                                                }
+                                            }
+                                        }
+                                    </select>
+                                    <span asp-validation-for="StateID" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="CityName" class="col-md-3 control-label"><span class="text-danger">*</span>City Name</label>
+                                <div class="col-md-9">
+                                    <input type="text"
+                                           id="CityName"
+                                           name="CityName"
+                                           class="form-control"
+                                           asp-for="CityName"
+                                           placeholder="Enter City Name" />
+                                    <span asp-validation-for="CityName" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="CityCode" class="col-md-3 control-label"><span class="text-danger">*</span>City Code</label>
+                                <div class="col-md-9">
+                                    <input type="text"
+                                           id="CityCode"
+                                           name="CityCode"
+                                           class="form-control"
+                                           asp-for="CityCode"
+                                           placeholder="Enter City Code" />
+                                    <span asp-validation-for="CityCode" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="col-md-offset-3 col-md-9">
+                                    <input type="submit" class="btn btn-success" value="Save" />
+                                    <a class="btn btn-default"
+                                       asp-controller="City"
+                                       asp-action="CityList">Cancel</a>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $("#CountryID").change(function () {
+                var countryId = $(this).val();
+                if (countryId) {
+                    $.ajax({
+                        url: '@Url.Action("GetStatesByCountry", "City")',
+                        type: "POST", 
+                        data: { CountryID: countryId }, 
+                        success: function (data) {
+                            $("#StateID")
+                                .empty()
+                                .append('<option value="">Select State</option>');
+                            $.each(data, function (i, state) {
+                                $("#StateID").append(
+                                    '<option value="' +
+                                    state.stateID +
+                                    '">' +
+                                    state.stateName +
+                                    "</option>"
+                                );
+                            });
+                            console.log(state.stateID);
+                        },
+                        error: function (xhr, status, error) {
+                            console.error(error);
+                        },
+                    });
+                } else {
+                    $("#StateID").empty().append('<option value="">Select State</option>');
+                }
+            });
+        });
+    </script>
+} 

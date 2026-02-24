@@ -1,0 +1,120 @@
+﻿@model Quizmanagement.Models.QuizWiseQuestionsModel
+
+<div class="pagetitle">
+    <h1>Quiz Wise Questions</h1>
+    <nav>
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item">Tables</li>
+            <li class="breadcrumb-item active">Quiz Wise Questions</li>
+        </ol>
+    </nav>
+</div><!-- End Page Title -->
+
+<body>
+    <section class="section">
+        <div class="row">
+            <div class="col-lg-12">
+
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Add Quiz Wise Questions</h5>
+
+                        <!-- Horizontal Form -->
+
+                        <div class="container mt-5">
+
+                            <form asp-controller="MST_QuizWiseQuestions" asp-action="QuizWiseQuestionsAddEdit" method="post">
+
+                                <style>
+                                    .required-star {
+                                        color: red;
+                                        margin-right: 5px;
+                                    }
+
+                                    .form-label {
+                                        width: 200px;
+                                        margin-right: 10px;
+                                    }
+
+                                    .form-control {
+                                        flex: 1;
+                                    }
+
+                                    .text-start {
+                                        margin-top: 10px;
+                                    }
+                                </style>
+                            
+                                <input type="text" asp-for="QuizID"/>
+                                <input type="text" asp-for="QuestionID" />
+                                @* <input type="text" asp-for="UserID"/> *@
+                              
+
+                                <!--quiz-->
+                                <div class="mb-3 row">
+                                    <label for="QuizName" class="col-sm-2 col-form-label text-start">
+                                        <span class="required-star">*</span>Quiz
+                                    </label>
+                                    <div class="col">
+                                        <select class="form-control" asp-for="QuizName" asp-items="@(new SelectList(ViewBag.QuizList, "QuizID", "QuizName"))">
+                                            <option value="">Select Quiz</option>
+                                        </select>
+
+                                        <span asp-validation-for="QuizName" class="text-danger"></span>
+                                    </div>
+                                </div>
+                                <!--question-->
+                                <div class="mb-3 row">
+                                    <label for="TotalQuestions" class="col-sm-2 col-form-label text-start">
+                                        <span class="required-star">*</span>Question
+                                    </label>
+                                    <div class="col">
+                                        <select class="form-control" asp-for="TotalQuestions" asp-items="@(new SelectList(ViewBag.QuestionList, "QuestionID", "QuestionText"))">
+                                            <option value="">Select Question </option>
+                                        </select>
+
+                                        <span asp-validation-for="TotalQuestions" class="text-danger"></span>
+                                    </div>
+                                </div>
+
+                                 <!--username--> 
+                                 @* <div class="mb-3 row">  *@
+                                 @*     <label for="username" class="col-sm-2 col-form-label text-start">  *@
+                                 @*         <span class="required-star">*</span>User Name *@
+                                 @*     </label>  *@
+                                 @*     <div class="col">  *@
+                                 @*          <select class="form-control" asp-for="UserName" asp-items="@(new SelectList(ViewBag.UserList, "UserID", "UserName"))">   *@
+                                 @*              <option value="">Select User </option>   *@
+                                 @*          </select>   *@
+                                 @*         <input asp-for="UserName" type="number" class="form-control" id="username" placeholder="Enter username" maxlength="100">  *@
+                                 @*         <span asp-validation-for="UserName" class="text-danger"></span>  *@
+                                 @*     </div>  *@
+                                 @* </div>  *@
+
+                                <div class="row mt-4">
+                                    <div class="col-md-6">
+
+                                        <button type="submit" class="btn btn-success me-2">Save</button>
+
+                                        <a class="btn btn-danger" asp-controller="MST_QuizWiseQuestions" asp-action="MST_QuizWiseQuestionsList">Cancle</a>
+
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+        </div>
+
+        </div>
+    </section>
+
+
+
+</body>

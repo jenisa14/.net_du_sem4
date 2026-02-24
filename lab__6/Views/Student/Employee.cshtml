@@ -1,0 +1,104 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@* empid, *@
+@* name, *@
+@* designation, *@
+@* age,
+	joiniung date,
+	salary,
+	dob,
+	shift,
+	DEPARTMENT,
+	email,
+	phone no
+
+*@
+
+<!doctype html>
+
+<html>
+<head>
+
+	<style>
+		table, th, td {
+			border: 1px solid black;
+		}
+
+		th, td {
+			padding: 10px;
+		}
+
+	</style>
+	<h1>Employee Information</h1>
+	<p>click on add button to insert data</p>
+	<a class="btn btn-primary" asp-controller="Student" asp-action="Employee_form">ADD</a>
+	<title></title>
+</head>
+
+<body bgcolor="black" text="white">
+
+	
+
+	<table  width=100% height=200px border=1px cellspacing=0px cellpadding=10px>
+
+		<th>AGE</th>
+		<th>NAME</th>
+		<th>SALARY</th>
+		<th>DOB</th>
+		<th>DIGNATION</th>
+		<th>SHIFT</th>
+		<th>DEPARTMENT</th>
+		<th>EMAIL</th>
+		<th>CONTACT_NO</th>
+
+		<tr>
+			<td>22</td>
+			<td>jenisa</td>
+			<td>500000</td>
+			<td>14-dec-2005</td>
+			<td>CEO</td>
+			<td>morning</td>
+			<td>management</td>
+			<td>jenisa@gmail.com</td>
+			<td>1234567890</td>
+
+
+		</tr>
+
+		<tr>
+			<td>24</td>
+			<td>payal</td>
+			<td>600000</td>
+			<td>18-aug-2006</td>
+			<td>MANAGER</td>
+			<td>morning</td>
+			<td>IT</td>
+			<td>payal@gmail.com</td>
+			<td>0987654321</td>
+
+		</tr>
+
+		<tr>
+			<td>23</td>
+			<td>kinjal</td>
+			<td>900000</td>
+			<td>27-sep-2005</td>
+			<td>CA</td>
+			<td>after-noon</td>
+			<td>economi</td>
+			<td>kinjal@gmail.com</td>
+			<td>3456789231</td>
+
+		</tr>
+
+
+
+	</table>
+
+</body>
+
+</html>

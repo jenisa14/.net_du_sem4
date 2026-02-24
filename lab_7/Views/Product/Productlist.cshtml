@@ -1,0 +1,101 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@* product_id *@
+@* product_name *@
+@* description *@
+@* price *@
+@* category *@
+@* stoc_quantity *@
+@* is_active *@
+@* release_date *@
+@* image_url *@
+@* tags *@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h2>product details</h2>
+    <a class="btn btn-primary" asp-controller="Product" asp-action="Product_form">ADD</a>
+    <title>Product</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+ 
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>product_id</th>
+                    <th>product_name</th>
+                    @* <th>description</th> *@
+                    <th>price</th>
+                    @* <th>category</th> *@
+                    @* <th>stoc_quantity</th> *@
+                    @* <th>is_active</th> *@
+                    @* <th>release_date</th> *@
+                    @* <th>image_url</th> *@
+
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                  
+                     <td>@ViewBag.Id</td> 
+                     <td>@ViewBag.Name</td> 
+                     <td>@ViewBag.Price</td> 
+                  
+                </tr>
+                @* <tr> *@
+                @*     <td>101</td> *@
+                @*     <td>computer</td> *@
+                @*     <td>hp gaming </td> *@
+                @*     <td>800000</td> *@
+                @*     <td>electonic</td> *@
+                @*     <td>2</td> *@
+                @*     <td>yes</td> *@
+                @*     <td>14-dec-1588</td> *@
+                @*     <td><img src="~/images/h1.jpg" width="150" height="150"></td> *@
+                @* </tr> *@
+
+                @* <tr> *@
+                @*     <td>102</td> *@
+                @*     <td>saree</td> *@
+                @*     <td>banarasi saree</td> *@
+                @*     <td>10000</td> *@
+                @*     <td>cloth</td> *@
+                @*     <td>5</td> *@
+                @*     <td>yes</td> *@
+                @*     <td>23-08-1999</td> *@
+                @*     <td><img src="~/images/s1.png" width="150" height="150"></td> *@
+                @* </tr> *@
+
+                @* <tr> *@
+                @*     <td>103</td> *@
+                @*     <td>coffee</td> *@
+                @*     <td>starbucks </td> *@
+                @*     <td>900</td> *@
+                @*     <td>drinks</td> *@
+                @*     <td>10</td> *@
+                @*     <td>yes</td> *@
+                @*     <td>3-01-2000</td> *@
+                @*     <td><img src="~/images/c1.jpg" width="150" height="150"></td> *@
+                @* </tr> *@
+              
+
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

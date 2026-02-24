@@ -1,0 +1,7 @@
+D:\DU\SEM-4TH\.NET\Employee\obj\Debug\net8.0\Employee.GeneratedMSBuildEditorConfig.editorconfig
+D:\DU\SEM-4TH\.NET\Employee\obj\Debug\net8.0\Employee.AssemblyInfoInputs.cache
+D:\DU\SEM-4TH\.NET\Employee\obj\Debug\net8.0\Employee.AssemblyInfo.cs
+D:\DU\SEM-4TH\.NET\Employee\obj\Debug\net8.0\Employee.csproj.CoreCompileInputs.cache
+D:\DU\SEM-4TH\.NET\Employee\obj\Debug\net8.0\Employee.MvcApplicationPartsAssemblyInfo.cache
+D:\DU\SEM-4TH\.NET\Employee\obj\Debug\net8.0\Employee.RazorAssemblyInfo.cache
+D:\DU\SEM-4TH\.NET\Employee\obj\Debug\net8.0\Employee.RazorAssemblyInfo.cs

@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\taghelpers\\customtaghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:taghelpers\\customtaghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\taghelpers\\taghelperdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:taghelpers\\taghelperdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\taghelpers\\backgroundcolorth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:taghelpers\\backgroundcolorth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|d:\\du\\sem-4th\\.net\\customtaghelper\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDDD5849-9D48-4C75-B38D-59ED5A14F6C0}|Customtaghelper.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1346611293:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TagHelperDemo.cs",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\TagHelpers\\TagHelperDemo.cs",
+              "RelativeDocumentMoniker": "TagHelpers\\TagHelperDemo.cs",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\TagHelpers\\TagHelperDemo.cs",
+              "RelativeToolTip": "TagHelpers\\TagHelperDemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T02:38:14.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-02-12T14:58:56.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-12T14:56:19.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-12T14:53:04.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomTagHelper.cs",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\TagHelpers\\CustomTagHelper.cs",
+              "RelativeDocumentMoniker": "TagHelpers\\CustomTagHelper.cs",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\TagHelpers\\CustomTagHelper.cs",
+              "RelativeToolTip": "TagHelpers\\CustomTagHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T14:51:37.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T15:02:29.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BackgroundColorTH.cs",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\TagHelpers\\BackgroundColorTH.cs",
+              "RelativeDocumentMoniker": "TagHelpers\\BackgroundColorTH.cs",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\TagHelpers\\BackgroundColorTH.cs",
+              "RelativeToolTip": "TagHelpers\\BackgroundColorTH.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T15:15:12.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-12T14:59:40.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-12T15:01:55.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\DU\\SEM-4TH\\.NET\\Customtaghelper\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T15:02:02.808Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

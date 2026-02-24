@@ -1,0 +1,80 @@
+﻿@model Quizmanagement.Models.QuestionLevelModel
+
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-12">
+
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Add QuestionLevel </h5>
+
+                    <!-- Horizontal Form -->
+
+                    <div class="container mt-5">
+
+                        <form asp-action="QuestionLevelAddEdit" asp-controller="MST_QuestionLevel" method="post">
+                            <style>
+                                .required-star {
+                                    color: red;
+                                    margin-right: 5px;
+                                }
+
+                                .form-label {
+                                    width: 200px;
+                                    margin-right: 10px;
+                                }
+
+                                .form-control {
+                                    flex: 1;
+                                }
+
+                                .text-start {
+                                    margin-top: 10px;
+                                }
+                            </style>
+                           
+                           <input type="text" asp-for="QuestionLevelID"/>
+                            <input type="text" asp-for="UserID"/>
+                           
+                           <!--questionlevel-->
+                           <div class="mb-3 row">
+                                  <label for="quizName" class="col-sm-2 col-form-label text-start">
+                                      <span class="required-star">*</span> Question Level
+                                  </label>
+                                  <div class="col">
+                                       <input asp-for="QuestionLevel"   class="form-control"  placeholder="Enter Questionlevel(easy,medium,hard)">
+                                       <span asp-validation-for="QuestionLevel" class="text-danger"></span>
+                                  </div>
+                           </div>
+                           <!--username-->
+
+                             <div class="mb-3 row"> 
+                                 <label for="quizname" class="col-sm-2 col-form-label text-start"> 
+                                     <span class="required-star">*</span> User Name 
+                                 </label> 
+                                 <div class="col"> 
+                                     <input asp-for="UserName" class="form-control" placeholder="Enter UserName"> 
+                                     <span asp-validation-for="UserName" class="text-danger"></span> 
+                                 </div> 
+                             </div> 
+
+                            <!-- Submit Button -->
+                            <div class="mb-3 row">
+                                <div class="col-sm-6 offset-sm-2">
+
+                                    <button type="submit" class="btn btn-success me-2">Save</button>
+
+                                    <a class="btn btn-danger" asp-controller="MST_QuestionLevel" asp-action="MST_QuestionLevelList">Cancle</a>
+                                </div>
+                            </div>
+                        </form>
+
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

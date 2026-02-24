@@ -1,0 +1,229 @@
+﻿@model Quizmanagement.Models.DashboardModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml"; // Ensure this points to your main layout
+}
+
+<main id="main" class="main">
+    <div class="pagetitle">
+        <h1>Dashboard</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item active">Dashboard</li>
+            </ol>
+        </nav>
+    </div>
+
+    @if (ViewBag.ErrorMessage != null)
+    {
+        <div class="alert alert-danger">@ViewBag.ErrorMessage</div>
+    }
+
+    <section class="section dashboard">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="row">
+                    <!-- Quiz Card -->
+                    <div class="col-xxl-4 col-md-6">
+                        <div class="card info-card sales-card">
+                            <div class="card-body">
+                                <h5 class="card-title">Total Quizzes</h5>
+                                <div class="d-flex align-items-center">
+                                    <div class="card-icon rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-journal-text"></i>
+                                    </div>
+                                    <div class="ps-3">
+                                        <h2>@Model.QuizCount</h2>
+                                        <a asp-controller="Quiz" asp-action="MST_QuizList" class="text-muted small pt-2 ps-1">View Quizzes</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question Card -->
+                    <div class="col-xxl-4 col-md-6">
+                        <div class="card info-card customers-card">
+                            <div class="card-body">
+                                <h5 class="card-title">Total Questions</h5>
+                                <div class="d-flex align-items-center">
+                                    <div class="card-icon rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-question-circle"></i>
+                                    </div>
+                                    <div class="ps-3">
+                                        <h2>@Model.QuestionCount</h2>
+                                        <a asp-controller="Question" asp-action="MST_QuestionList" class="text-muted small pt-2 ps-1">View Questions</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QuestionLevel Card -->
+                    <div class="col-xxl-4 col-md-6">
+                        <div class="card info-card revenue-card">
+                            <div class="card-body">
+                                <h5 class="card-title">Total Question Levels</h5>
+                                <div class="d-flex align-items-center">
+                                    <div class="card-icon rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-bar-chart"></i>
+                                    </div>
+                                    <div class="ps-3">
+                                        <h2>@Model.QuestionLevelCount</h2>
+                                        <a asp-controller="QuestionLevel" asp-action="MST_QuestionLevelList" class="text-muted small pt-2 ps-1">View Question Levels</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QuizWiseQuestions Card -->
+                    <div class="col-xxl-4 col-md-6">
+                        <div class="card info-card revenue-card">
+                            <div class="card-body">
+                                <h5 class="card-title">Total Quiz-Wise Questions</h5>
+                                <div class="d-flex align-items-center">
+                                    <div class="card-icon rounded-circle d-flex align-items-center justify-content-center">
+                                        <i class="bi bi-list-check"></i>
+                                    </div>
+                                    <div class="ps-3">
+                                        <h2>@Model.QuizWiseQuestionsCount</h2>
+                                        <a asp-controller="QuizWiseQuestions" asp-action="MST_QuizWiseQuestionsList" class="text-muted small pt-2 ps-1">View Quiz-Wise Questions</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Bar Chart -->
+            <div class="col-lg-8">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Counts Comparison</h5>
+                        <canvas id="countsChart" style="max-height: 300px;"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            @* <!-- Summary Table --> *@
+            @* <div class="col-12"> *@
+            @*     <div class="card recent-sales overflow-auto"> *@
+            @*         <div class="filter"> *@
+            @*             <a class="icon" href="#" data-bs-toggle="dropdown"><i class="bi bi-three-dots"></i></a> *@
+            @*             <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow"> *@
+            @*                 <li class="dropdown-header text-start"> *@
+            @*                     <h6>Filter</h6> *@
+            @*                 </li> *@
+            @*                 <li><a class="dropdown-item" href="#">Today</a></li> *@
+            @*                 <li><a class="dropdown-item" href="#">This Month</a></li> *@
+            @*                 <li><a class="dropdown-item" href="#">This Year</a></li> *@
+            @*             </ul> *@
+            @*         </div> *@
+            @*         <div class="card-body"> *@
+            @*             <h5 class="card-title">Data Summary <span>| Today</span></h5> *@
+            @*             <table class="table table-borderless datatable"> *@
+            @*                 <thead> *@
+            @*                     <tr> *@
+            @*                         <th scope="col">Type</th> *@
+            @*                         <th scope="col">Count</th> *@
+            @*                         <th scope="col">Details</th> *@
+            @*                     </tr> *@
+            @*                 </thead> *@
+            @*                 <tbody> *@
+            @*                     <tr> *@
+            @*                         <td>Quizzes</td> *@
+            @*                         <td>@Model.QuizCount</td> *@
+            @*                         <td><a asp-controller="Quiz" asp-action="MST_QuizList" class="text-primary">View Quiz Details</a></td> *@
+            @*                     </tr> *@
+            @*                     <tr> *@
+            @*                         <td>Questions</td> *@
+            @*                         <td>@Model.QuestionCount</td> *@
+            @*                         <td><a asp-controller="Question" asp-action="MST_QuestionList" class="text-primary">View Question Details</a></td> *@
+            @*                     </tr> *@
+            @*                     <tr> *@
+            @*                         <td>Question Levels</td> *@
+            @*                         <td>@Model.QuestionLevelCount</td> *@
+            @*                         <td><a asp-controller="QuestionLevel" asp-action="MST_QuestionLevelList" class="text-primary">View Question Level Details</a></td> *@
+            @*                     </tr> *@
+            @*                     <tr> *@
+            @*                         <td>Quiz-Wise Questions</td> *@
+            @*                         <td>@Model.QuizWiseQuestionsCount</td> *@
+            @*                         <td><a asp-controller="QuizWiseQuestions" asp-action="MST_QuizWiseQuestionsList" class="text-primary">View Quiz-Wise Question Details</a></td> *@
+            @*                     </tr> *@
+            @*                 </tbody> *@
+            @*                 </tbody> *@
+            @*             </table> *@
+            @*         </div> *@
+            @*     </div> *@
+            @* </div> *@
+        </div>
+    </section>
+</main>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const ctx = document.getElementById('countsChart').getContext('2d');
+            const countsChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Quizzes', 'Questions', 'Question Levels', 'Quiz-Wise Questions'],
+                    datasets: [{
+                        label: 'Total Count',
+                        data: [@Model.QuizCount, @Model.QuestionCount, @Model.QuestionLevelCount, @Model.QuizWiseQuestionsCount],
+                        backgroundColor: [
+                            'rgba(54, 162, 235, 0.6)',
+                            'rgba(255, 99, 132, 0.6)',
+                            'rgba(75, 192, 192, 0.6)',
+                            'rgba(153, 102, 255, 0.6)'
+                        ],
+                        borderColor: [
+                            'rgba(54, 162, 235, 1)',
+                            'rgba(255, 99, 132, 1)',
+                            'rgba(75, 192, 192, 1)',
+                            'rgba(153, 102, 255, 1)'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'Total Count'
+                            }
+                        },
+                        x: {
+                            title: {
+                                display: true,
+                                text: 'Entity Type'
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'top'
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return `${context.dataset.label}: ${context.raw}`;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+}

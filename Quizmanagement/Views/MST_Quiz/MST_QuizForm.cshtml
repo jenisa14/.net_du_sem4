@@ -1,0 +1,208 @@
+﻿@* @model Quizmanagement.Models.QuizModel *@
+@* <div class="pagetitle"> *@
+@*     <h1>Form Layouts</h1> *@
+@*     <nav> *@
+@*         <ol class="breadcrumb"> *@
+@*             <li class="breadcrumb-item"><a href="index.html">Home</a></li> *@
+@*             <li class="breadcrumb-item">Forms</li> *@
+@*             <li class="breadcrumb-item active">Quiz</li> *@
+@*         </ol> *@
+@*     </nav> *@
+@* </div><!-- End Page Title --> *@
+
+@* <section class="section"> *@
+@*     <div class="row"> *@
+@*         <div class="col-lg-12"> *@
+
+@*             <div class="card"> *@
+@*                 <div class="card-body"> *@
+@*                     <h5 class="card-title">Add Quiz</h5> *@
+
+@*                     <!-- Horizontal Form --> *@
+
+@*                     <div class="container mt-5"> *@
+
+@*                         <form asp-controller="MST_Quiz" asp-action="QuizAddEdit" method="post"> *@
+@*                             <style> *@
+@*                                 .required-star { *@
+@*                                     color: red; *@
+@*                                     font-size: 1.2em; *@
+@*                                     margin-right: 5px; *@
+@*                                 } *@
+
+@*                                 .form-label { *@
+@*                                     width: 150px; *@
+@*                                     margin-right: 10px; *@
+@*                                 } *@
+
+@*                                 .form-control { *@
+@*                                     flex: 1; *@
+@*                                 } *@
+
+@*                                 .text-start { *@
+@*                                     margin-top: 10px; *@
+@*                                 } *@
+@*                             </style> *@
+@*                             <input type="hidden" asp-for="QuizID" /> *@
+@*                             <!-- Quiz Name --> *@
+@*                             <div class="mb-3 row"> *@
+@*                                 <label for="quizName" class="col-sm-2 col-form-label text-start"> *@
+@*                                     <span class="required-star">*</span> Quiz name *@
+@*                                 </label> *@
+@*                                 <div class="col"> *@
+@*                                     <input asp-for="QuizName" type="text" class="form-control" id="quizName" placeholder="Enter Quiz Name" maxlength="100"> *@
+@*                                     <span asp-validation-for="QuizName" class="text-danger"></span> *@
+@*                                 </div> *@
+@*                             </div> *@
+
+@*                             <!-- Quiz Date --> *@
+@*                             <div class="mb-3 row"> *@
+@*                                 <label for="quizDate" class="col-sm-2 col-form-label text-start"> *@
+@*                                     <span class="required-star">*</span> Quiz date *@
+@*                                 </label> *@
+@*                                 <div class="col"> *@
+@*                                     <input asp-for="QuizDate" type="date" class="form-control" id="quizDate"> *@
+@*                                     <span asp-validation-for="QuizDate" class="text-danger"></span> *@
+@*                                 </div> *@
+@*                             </div> *@
+
+@*                             <!-- Total Questions --> *@
+@*                             <div class="mb-3 row"> *@
+@*                                 <label for="totalQuestions" class="col-sm-2 col-form-label text-start"> *@
+@*                                     <span class="required-star">*</span> Total questions *@
+@*                                 </label> *@
+@*                                 <div class="col"> *@
+@*                                     <input asp-for="TotalQuestions" type="number" class="form-control" id="totalQuestions" placeholder="Enter Total Questions"> *@
+@*                                     <span asp-validation-for="TotalQuestions" class="text-danger"></span> *@
+@*                                 </div> *@
+@*                             </div> *@
+
+@*                             <!-- Buttons --> *@
+@*                             <div class="mb-3 row"> *@
+@*                                 <div class="col-sm-6 offset-sm-2"> *@
+
+@*                                     <button type="submit" class="btn btn-success me-2">Save</button> *@
+
+@*                                     <a class="btn btn-danger" asp-controller="MST_Quiz" asp-action="MST_QuizList">Cancle</a> *@
+
+@*                                 </div> *@
+@*                             </div> *@
+
+
+@*                         </form> *@
+
+
+@*                     </div> *@
+
+
+@*                 </div> *@
+@*             </div> *@
+@*         </div> *@
+@*     </div> *@
+@* </section> *@
+
+
+@model Quizmanagement.Models.QuizModel
+<div class="pagetitle">
+    <h1>Form Layouts</h1>
+    <nav>
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item">Forms</li>
+            <li class="breadcrumb-item active">Quiz</li>
+        </ol>
+    </nav>
+</div>
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-12">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">@(Model.QuizID == 0 ? "Add Quiz" : "Edit Quiz")</h5>
+
+                    @if (TempData["ErrorMessage"] != null)
+                    {
+                        <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+                    }
+                    @if (TempData["SuccessMessage"] != null)
+                    {
+                        <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+                    }
+
+                    <form asp-controller="MST_Quiz" asp-action="QuizAddEdit" method="post">
+                        <style>
+                            .required-star {
+                                color: red;
+                                font-size: 1.2em;
+                                margin-right: 5px;
+                            }
+
+                            .form-label {
+                                width: 150px;
+                                margin-right: 10px;
+                            }
+
+                            .form-control {
+                                flex: 1;
+                            }
+
+                            .text-start {
+                                margin-top: 10px;
+                            }
+                        </style>
+                        <input type="hidden" asp-for="QuizID" />
+                        <input type="hidden" asp-for="UserID" value="@CommonVariables.UserID()" />
+
+                        <!-- Quiz Name -->
+                        <div class="mb-3 row">
+                            <label for="quizName" class="col-sm-2 col-form-label text-start">
+                                <span class="required-star">*</span> Quiz name
+                            </label>
+                            <div class="col">
+                                <input asp-for="QuizName" type="text" class="form-control" id="quizName" placeholder="Enter Quiz Name" maxlength="100">
+                                <span asp-validation-for="QuizName" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Date -->
+                        <div class="mb-3 row">
+                            <label for="quizDate" class="col-sm-2 col-form-label text-start">
+                                <span class="required-star">*</span> Quiz date
+                            </label>
+                            <div class="col">
+                                <input asp-for="QuizDate" type="date" class="form-control" id="quizDate" value="@(Model.QuizDate?.ToString("yyyy-MM-dd"))">
+                                <span asp-validation-for="QuizDate" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Total Questions -->
+                        <div class="mb-3 row">
+                            <label for="totalQuestions" class="col-sm-2 col-form-label text-start">
+                                <span class="required-star">*</span> Total questions
+                            </label>
+                            <div class="col">
+                                <input asp-for="TotalQuestions" type="number" class="form-control" id="totalQuestions" placeholder="Enter Total Questions">
+                                <span asp-validation-for="TotalQuestions" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="mb-3 row">
+                            <div class="col-sm-6 offset-sm-2">
+                                <button type="submit" class="btn btn-success me-2">Save</button>
+                                <a class="btn btn-danger" asp-controller="MST_Quiz" asp-action="MST_QuizList">Cancel</a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.11/jquery.validate.unobtrusive.min.js"></script>
+}
